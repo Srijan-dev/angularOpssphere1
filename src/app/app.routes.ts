@@ -31,6 +31,7 @@ export const routes: Routes = [
   // All authenticated pages will live here later.
   //Why do we keep /app instead of putting everything at the root?
   // Because all authenticated pages share the same layout (Header, Sidebar, Footer). Grouping them under /app makes it easy to apply a common layout, guards, and child routes. It also scales better as the application grows.
+  
   {
     path: 'app',
     loadComponent: () =>
