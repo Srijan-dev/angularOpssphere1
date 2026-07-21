@@ -1,0 +1,157 @@
+/*=========================================================
+  Shared Page Header
+-----------------------------------------------------------
+
+Used throughout the application.
+
+Dashboard
+
+Employees
+
+Projects
+
+Reports
+
+Settings
+
+=========================================================*/
+
+.page-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 24px;
+
+    margin-bottom: 3px;
+
+    /*
+     * Allows items to wrap instead of overflowing
+     * on smaller screens.
+     */
+    flex-wrap: wrap;
+
+}
+
+/*=========================================================
+  Left Section
+=========================================================*/
+
+.page-info {
+
+    flex: 1;
+
+    min-width: 250px;
+
+}
+
+/*---------------------------------------------------------
+  Page Title
+---------------------------------------------------------*/
+
+.page-info h1 {
+
+    margin: 0;
+
+    /*
+     * Responsive Typography
+     *
+     * Minimum : 32px
+     * Preferred : 4vw
+     * Maximum : 40px
+     */
+    font-size: clamp(2rem, 4vw, 2.5rem);
+
+    font-weight: 400;
+
+    color: #111827;
+
+}
+
+/*---------------------------------------------------------
+  Subtitle
+---------------------------------------------------------*/
+
+.page-info p {
+
+    margin-top: 8px;
+
+    color: #6b7280;
+
+    font-size: clamp(.95rem, 2vw, 1.125rem);
+
+    line-height: 1.6;
+
+}
+
+/*=========================================================
+  Right Section
+=========================================================*/
+
+.page-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+/*=========================================================
+  Tablet
+=========================================================*/
+
+@media (max-width: 768px) {
+
+    .page-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .page-actions {
+
+        width: 100%;
+
+        justify-content: flex-start;
+
+    }
+
+}
+
+/*=========================================================
+  Mobile
+=========================================================*/
+
+@media (max-width: 480px) {
+
+    .page-header {
+
+        gap: 20px;
+
+    }
+
+    /*
+     * Any projected button
+     * automatically becomes full width.
+     */
+
+    .page-actions {
+
+        width: 100%;
+
+    }
+
+    .page-actions > * {
+
+        width: 100%;
+
+    }
+
+}

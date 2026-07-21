@@ -1,0 +1,64 @@
+mat-toolbar {
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  background: white;
+  box-sizing: border-box;
+
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0;
+  
+}
+
+
+
+
+.left-section,
+.right-section {
+  display: flex;
+  align-items: center;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.logo {
+  margin-left: 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 24px;
+
+  min-width: auto;
+}
+
+.username {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.profile-icon,
+.arrow {
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+}
+
+/* Displays the title of the current page
+   such as Dashboard, Employees, Projects, etc. */
+.page-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: 16px;
+}

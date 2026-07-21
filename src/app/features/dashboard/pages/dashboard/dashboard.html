@@ -1,1 +1,48 @@
-<p>dashboard works!</p>
+<app-page-header
+    title="Dashboard"
+    subtitle="Welcome back, {{ authService.getUsername() }}! Here's an overview of your organization.">
+</app-page-header>
+
+<div class="dashboard-grid">
+
+  <mat-card class="dashboard-card">
+    <mat-card-content>
+      <mat-icon>groups</mat-icon>
+
+      <h2>124</h2>
+
+      <p>Employees</p>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="dashboard-card">
+    <mat-card-content>
+      <mat-icon>folder</mat-icon>
+
+      <h2>18</h2>
+
+      <p>Projects</p>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="dashboard-card">
+    <mat-card-content>
+      <mat-icon>task</mat-icon>
+
+      <h2>42</h2>
+
+      <p>Tasks</p>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="dashboard-card">
+    <mat-card-content>
+      <mat-icon>bar_chart</mat-icon>
+
+      <h2>16</h2>
+
+      <p>Reports</p>
+    </mat-card-content>
+  </mat-card>
+
+</div>

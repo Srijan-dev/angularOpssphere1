@@ -1,1 +1,46 @@
-<p>sidebar works!</p>
+<div class="sidebar-brand">
+
+  <div class="logo-circle">
+    O
+  </div>
+
+  <div class="brand-info">
+    
+
+    <h2>OpsSphere</h2>
+    <span>Enterprise Portal</span>
+
+  
+  </div>
+
+</div>
+
+<mat-divider></mat-divider>
+
+<mat-nav-list>
+
+@for (item of menuItems(); track item.route) {
+
+    <a
+      mat-list-item
+      [routerLink]="item.route"
+      routerLinkActive="active-link"
+      (click)="layoutService.handleNavigation()"
+      >
+
+      <mat-icon matListItemIcon>
+        {{ item.icon }}
+      </mat-icon>
+
+      
+
+  <span matListItemTitle>
+    {{ item.label }}
+  </span>
+
+
+
+    </a>
+}
+
+</mat-nav-list>

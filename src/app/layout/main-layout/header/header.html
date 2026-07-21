@@ -1,1 +1,82 @@
-<p>header works!</p>
+<mat-toolbar class="mat-elevation-z2">
+
+  <!-- Left Section -->
+  <div class="left-section">
+
+    <button (click)="layoutService.toggleSidebar()" mat-icon-button>
+
+      <mat-icon>menu</mat-icon>
+
+    </button>
+
+    <!-- Displays the current page title from the active route -->
+    <span class="page-title">
+      {{ pageTitle() }}
+    </span>
+
+
+
+  </div>
+
+  <!-- Pushes everything after it to the right -->
+  <span class="spacer"></span>
+
+  <!-- Right Section -->
+  <div class="right-section">
+
+    <button mat-icon-button>
+
+      <mat-icon>notifications</mat-icon>
+
+    </button>
+
+    <button mat-button class="profile-btn" [matMenuTriggerFor]="profileMenu">
+
+      <mat-icon class="profile-icon">account_circle</mat-icon>
+
+      <span class="username">
+        {{ authService.getUsername() }}
+      </span>
+
+      <mat-icon class="arrow">
+        keyboard_arrow_down
+      </mat-icon>
+
+    </button>
+  </div>
+
+</mat-toolbar>
+
+<mat-menu #profileMenu="matMenu">
+
+  <button mat-menu-item disabled>
+    <mat-icon>person</mat-icon>
+
+    <div>
+      <div>{{ authService.getName() }}</div>
+      <small>{{ authService.getEmail() }}</small>
+    </div>
+  </button>
+
+  <mat-divider></mat-divider>
+
+  <button mat-menu-item>
+    <mat-icon>badge</mat-icon>
+    <span>{{ authService.getRoles().join(', ') }}</span>
+  </button>
+
+  <button mat-menu-item>
+    <mat-icon>settings</mat-icon>
+    <span>Settings</span>
+  </button>
+
+  <mat-divider></mat-divider>
+
+  <button mat-menu-item (click)="authService.logout()">
+
+    <mat-icon>logout</mat-icon>
+    <span>Logout</span>
+
+  </button>
+
+</mat-menu>

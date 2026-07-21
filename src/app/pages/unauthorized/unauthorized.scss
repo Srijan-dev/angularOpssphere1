@@ -1,0 +1,174 @@
+/*=========================================================
+  Page Container
+-----------------------------------------------------------
+  Centers the card vertically and horizontally.
+=========================================================*/
+
+.unauthorized-container {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 24px;
+
+    background: #f5f7fb;
+
+}
+
+/*=========================================================
+  Card
+-----------------------------------------------------------
+  Main container holding the error information.
+=========================================================*/
+
+.card {
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 56px 48px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(15, 23, 42, .08);
+
+}
+
+/*=========================================================
+  Lock Icon
+=========================================================*/
+
+.icon {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-bottom: 24px;
+
+}
+
+.icon mat-icon {
+
+    width: 72px;
+    height: 72px;
+
+    font-size: 72px;
+
+    color: #ef4444;
+
+}
+
+/*=========================================================
+  Page Heading
+=========================================================*/
+
+h1 {
+
+    margin: 0 0 18px;
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    color: #1f2937;
+
+}
+
+/*=========================================================
+  Description
+=========================================================*/
+
+p {
+
+    margin: 0;
+
+    line-height: 1.7;
+
+    font-size: 16px;
+
+    color: #6b7280;
+
+}
+
+/*=========================================================
+  Error Code
+=========================================================*/
+
+.error-code {
+
+    display: block;
+
+    margin: 28px 0 36px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    letter-spacing: .5px;
+
+    color: #9ca3af;
+
+}
+
+/*=========================================================
+  Primary Button
+=========================================================*/
+
+.btn-primary {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 14px 28px;
+
+    border-radius: 10px;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background-color .25s ease,
+        transform .2s ease;
+
+}
+
+/* Hover State */
+
+.btn-primary:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+
+}
+
+/* Icon inside button */
+
+.btn-primary mat-icon {
+
+    font-size: 20px;
+
+    width: 20px;
+    height: 20px;
+
+}

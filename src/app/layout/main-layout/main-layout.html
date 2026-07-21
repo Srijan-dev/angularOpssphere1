@@ -1,5 +1,27 @@
-<app-header></app-header>
+<mat-sidenav-container class="layout-container">
 
-<app-sidebar></app-sidebar>
+  <!-- Sidebar Drawer -->
+  <mat-sidenav
+  [mode]="layoutService.isMobile() ? 'over' : 'side'"
+ [opened]="layoutService.isSidebarOpen()"
+  
+  >
 
-<router-outlet></router-outlet>
+    <app-sidebar />
+
+  </mat-sidenav>
+
+  <!-- Main Content -->
+  <mat-sidenav-content>
+
+    <app-header />
+
+    <main class="content">
+
+      <router-outlet />
+
+    </main>
+
+  </mat-sidenav-content>
+
+</mat-sidenav-container>

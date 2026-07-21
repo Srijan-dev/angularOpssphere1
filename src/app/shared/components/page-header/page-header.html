@@ -1,0 +1,87 @@
+<!--
+=========================================================
+ Shared Page Header
+---------------------------------------------------------
+
+This component provides a common page header
+for every feature module.
+
+Features
+
+✔ Responsive Layout
+
+✔ Page Title
+
+✔ Optional Subtitle
+
+✔ Content Projection for Actions
+
+Examples
+
+Dashboard
+Employees
+Projects
+Reports
+Settings
+
+=========================================================
+-->
+
+<div class="page-header">
+
+    <!--=============================================
+        Left Section
+    ==============================================-->
+
+    <div class="page-info">
+
+        <h1>
+
+            {{ title() }}
+
+        </h1>
+
+        @if(subtitle()){
+
+            <p>
+
+                {{ subtitle() }}
+
+            </p>
+
+        }
+
+    </div>
+
+    <!--=============================================
+        Right Section
+
+        Anything placed between
+
+        <app-page-header>
+
+            ...
+
+        </app-page-header>
+
+        will automatically render here.
+
+        Examples
+
+        Add Button
+
+        Export Button
+
+        Search Filters
+
+        Action Menu
+
+    ==============================================-->
+
+    <div class="page-actions">
+
+        <ng-content></ng-content>
+
+    </div>
+
+</div>

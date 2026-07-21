@@ -1,0 +1,52 @@
+<!--
+========================================================
+ Unauthorized Page
+--------------------------------------------------------
+ Displays a friendly message whenever an authenticated
+ user attempts to access a resource they are not
+ authorized to view.
+========================================================
+-->
+
+<div class="unauthorized-container">
+
+    <!-- Error Card -->
+    <div class="card">
+
+        <!-- Security Icon -->
+        <div class="icon">
+            <mat-icon>lock</mat-icon>
+        </div>
+
+        <!-- Main Heading -->
+        <h1>
+            Access Denied
+        </h1>
+
+        <!-- Description -->
+        <p>
+            You don't have permission to access this resource.
+            Please contact your administrator if you believe this is an error.
+        </p>
+
+        <!-- HTTP Status Code -->
+        <span class="error-code">
+            Error Code: 403
+        </span>
+
+        <!-- Primary Action -->
+        <a
+            routerLink="/app/dashboard"
+            class="btn-primary">
+
+            <mat-icon>
+                arrow_back
+            </mat-icon>
+
+            Back to Dashboard
+
+        </a>
+
+    </div>
+
+</div>
